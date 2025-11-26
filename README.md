@@ -37,3 +37,7 @@ Arquivo: `data/example_grids/grid1.json`
   [0,1,1,1,0,1,1,1,0],
   [0,0,0,0,0,0,0,0,0]
 ]# Projeto_busca_ia
+
+
+
+## video no youtube: https://www.youtube.com/watch?v=_wke3ZurOSY
